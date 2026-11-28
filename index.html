@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fcf8f3" />
+  <title>Happy Birthday ✨ A Little Keepsake For You</title>
+
+  <!-- Dreamy Scrapbook Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Soft Watercolor Atmosphere & Subtle Paper Grain -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="paper-grain"></div>
+  </div>
+
+  <!-- Ambient Sparkles Canvas & Foreground Celebration Confetti Canvas -->
+  <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Music & Sound Control Pill (shown after entering) -->
+  <div id="floating-controls" class="floating-controls hidden">
+    <button
+      id="bg-music-toggle"
+      class="music-pill"
+      type="button"
+      aria-label="Toggle background music"
+      aria-pressed="false"
+    >
+      <span class="music-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span id="bg-music-label" class="music-label">Soft Chimes</span>
+    </button>
+    <button
+      id="sparkle-burst-btn"
+      class="sparkle-pill"
+      type="button"
+      title="Release sparkles"
+      aria-label="Release confetti sparkles"
+    >
+      ✨
+    </button>
+  </div>
+
+  <!-- =========================================================
+       ENTRANCE GATE: SEALED KEEPSAKE COVER
+       ========================================================= -->
+  <section id="entrance-gate" class="entrance-gate" aria-label="Birthday Keepsake Cover">
+    <div class="entrance-card">
+      <div class="washi-tape washi-top-center washi-blush" aria-hidden="true"></div>
+      <span id="entrance-badge" class="eyebrow-pill">A Little Something For You</span>
+
+      <div class="wax-seal-emblem" aria-hidden="true">
+        <div class="wax-seal-ring">
+          <span class="wax-seal-icon">✦</span>
+        </div>
+      </div>
+
+      <h1 id="entrance-headline" class="hero-title">Happy Birthday</h1>
+      <p id="entrance-subtext" class="hero-subtext"></p>
+
+      <button id="open-keepsake-btn" class="primary-glow-btn" type="button">
+        <span id="entrance-btn-text">Tap to Open Your Keepsake ✨</span>
+      </button>
+
+      <p class="sound-hint">
+        <span>🎧</span> Best enjoyed with sound on
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN INTERACTIVE SCRAPBOOK EXPERIENCE
+       ========================================================= -->
+  <main id="main-experience" class="main-experience hidden" tabindex="-1">
+    <!-- Top Keepsake Header Ribbon -->
+    <header class="keepsake-header">
+      <div class="header-ribbon">
+        <span id="header-date-label" class="header-chip">A Special Day ✨</span>
+        <span class="header-divider" aria-hidden="true">•</span>
+        <span id="header-for-label" class="header-chip">Made for You</span>
+      </div>
+    </header>
+
+    <!-- CHAPTER 1: INTERACTIVE BIRTHDAY CAKE -->
+    <section id="chapter-cake" class="chapter-section reveal-on-scroll">
+      <div class="chapter-head">
+        <span id="cake-eyebrow" class="chapter-eyebrow"></span>
+        <h2 id="cake-title" class="chapter-title"></h2>
+        <p id="cake-instruction" class="chapter-subtitle"></p>
+      </div>
+
+      <div class="cake-stage">
+        <div id="cake-card" class="scrapbook-panel cake-panel">
+          <div class="washi-tape washi-tl washi-gold" aria-hidden="true"></div>
+          <div class="washi-tape washi-tr washi-lavender" aria-hidden="true"></div>
+
+          <div class="cake-illustration-wrap">
+            <!-- Candles sit cleanly above the cake top -->
+            <div id="candles-row" class="candles-row" role="group" aria-label="Birthday candles"></div>
+
+            <!-- Aesthetic Pastel Layered Cake SVG -->
+            <svg class="cake-svg" viewBox="0 0 320 205" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Soft shadow -->
+              <ellipse cx="160" cy="186" rx="128" ry="14" fill="#E8D8CC" fill-opacity="0.55" />
+              <!-- Ceramic Cake Stand -->
+              <path d="M135 162H185L193 182H127L135 162Z" fill="#FFFDF9" stroke="#DECBB8" stroke-width="2" />
+              <ellipse cx="160" cy="183" rx="52" ry="7" fill="#FFFDF9" stroke="#DECBB8" stroke-width="2" />
+              <ellipse cx="160" cy="160" rx="116" ry="13" fill="#FFFDF9" stroke="#DECBB8" stroke-width="2" />
+
+              <!-- Bottom Tier -->
+              <rect x="64" y="102" width="192" height="58" rx="16" fill="#FADCE0" stroke="#E4B8BF" stroke-width="2" />
+              <!-- Bottom Tier Frosting Drip -->
+              <path
+                d="M64 114C74 126 88 126 98 114C108 128 122 128 132 114C142 128 158 128 168 114C178 128 192 128 202 114C212 128 226 128 236 114C244 123 251 122 256 115V108C256 104 252 102 248 102H72C67 102 64 106 64 110V114Z"
+                fill="#FFFDF9"
+              />
+
+              <!-- Top Tier -->
+              <rect x="92" y="54" width="136" height="52" rx="15" fill="#FDE8D4" stroke="#E7C4A4" stroke-width="2" />
+              <!-- Top Tier Frosting Drip -->
+              <path
+                d="M92 66C101 77 113 77 122 66C131 79 144 79 153 66C162 79 175 79 184 66C193 79 206 79 215 66C220 72 224 72 228 67V62C228 57 224 54 218 54H102C96 54 92 57 92 62V66Z"
+                fill="#FFFDF9"
+              />
+
+              <!-- Cute Decorative Berries / Pearls -->
+              <circle cx="106" cy="54" r="6" fill="#E88D9C" />
+              <circle cx="132" cy="53" r="5" fill="#C99E5C" />
+              <circle cx="160" cy="52" r="6.5" fill="#E88D9C" />
+              <circle cx="188" cy="53" r="5" fill="#C99E5C" />
+              <circle cx="214" cy="54" r="6" fill="#E88D9C" />
+
+              <!-- Tiny Sprinkles -->
+              <rect x="115" y="84" width="8" height="3" rx="1.5" transform="rotate(-18 115 84)" fill="#C5A3DF" />
+              <rect x="155" y="88" width="8" height="3" rx="1.5" transform="rotate(22 155 88)" fill="#E48899" />
+              <rect x="192" y="82" width="8" height="3" rx="1.5" transform="rotate(-12 192 82)" fill="#88BEA4" />
+              <rect x="96" y="136" width="9" height="3" rx="1.5" transform="rotate(15 96 136)" fill="#C99E5C" />
+              <rect x="145" y="142" width="9" height="3" rx="1.5" transform="rotate(-20 145 142)" fill="#9E82C4" />
+              <rect x="206" y="138" width="9" height="3" rx="1.5" transform="rotate(12 206 138)" fill="#7EB49A" />
+            </svg>
+          </div>
+
+          <div class="cake-actions">
+            <p id="candle-progress" class="candle-progress"></p>
+            <div class="cake-btn-row">
+              <button id="blow-candles-btn" class="soft-pill-btn" type="button">
+                Blow Out Candles ✨
+              </button>
+              <button id="relight-candles-btn" class="ghost-pill-btn hidden" type="button">
+                Relight Candles 🕯️
+              </button>
+            </div>
+          </div>
+
+          <div id="wish-revealed-box" class="wish-revealed-box hidden" aria-live="polite">
+            <h3 id="wish-revealed-title" class="wish-title"></h3>
+            <p id="wish-revealed-text" class="wish-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: POP THE DREAM BUBBLES -->
+    <section id="chapter-bubbles" class="chapter-section reveal-on-scroll">
+      <div class="chapter-head">
+        <span id="bubbles-eyebrow" class="chapter-eyebrow"></span>
+        <h2 id="bubbles-title" class="chapter-title"></h2>
+        <p id="bubbles-subtitle" class="chapter-subtitle"></p>
+      </div>
+
+      <div id="bubbles-stage" class="bubbles-stage"></div>
+
+      <div id="bubble-note-display" class="bubble-note-display" aria-live="polite">
+        <div class="sticky-note-card">
+          <div class="washi-tape washi-top-center washi-mint" aria-hidden="true"></div>
+          <p id="bubble-note-placeholder" class="sticky-placeholder">
+            Tap any floating bubble above to pop open a little note ✨
+          </p>
+          <div id="bubble-note-content" class="sticky-content hidden">
+            <span id="bubble-note-tag" class="sticky-tag"></span>
+            <p id="bubble-note-text" class="handwritten-lg"></p>
+          </div>
+          <p id="bubble-counter" class="bubble-counter"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: POLAROID MEMORY SCRAPBOOK -->
+    <section id="chapter-scrapbook" class="chapter-section reveal-on-scroll">
+      <div class="chapter-head">
+        <span id="scrapbook-eyebrow" class="chapter-eyebrow"></span>
+        <h2 id="scrapbook-title" class="chapter-title"></h2>
+        <p id="scrapbook-subtitle" class="chapter-subtitle"></p>
+      </div>
+
+      <div id="polaroid-grid" class="polaroid-grid"></div>
+    </section>
+
+    <!-- CHAPTER 4: VOICE NOTES JUKEBOX ("PRESS PLAY WHEN...") -->
+    <section id="chapter-voice" class="chapter-section reveal-on-scroll">
+      <div class="chapter-head">
+        <span id="voice-eyebrow" class="chapter-eyebrow"></span>
+        <h2 id="voice-title" class="chapter-title"></h2>
+        <p id="voice-subtitle" class="chapter-subtitle"></p>
+      </div>
+
+      <div id="voice-notes-list" class="voice-notes-list"></div>
+    </section>
+
+    <!-- CHAPTER 5: HANDWRITTEN KEEPSAKE LETTER -->
+    <section id="chapter-letter" class="chapter-section reveal-on-scroll">
+      <div class="chapter-head">
+        <span id="letter-eyebrow" class="chapter-eyebrow"></span>
+        <h2 id="letter-title" class="chapter-title"></h2>
+      </div>
+
+      <div class="letter-wrapper">
+        <!-- Closed / Sealed Stationery View -->
+        <button id="unfold-letter-btn" class="sealed-letter-card" type="button">
+          <div class="washi-tape washi-tl washi-blush" aria-hidden="true"></div>
+          <div class="washi-tape washi-br washi-gold" aria-hidden="true"></div>
+          <div class="envelope-flap" aria-hidden="true"></div>
+          <div class="envelope-wax-seal" aria-hidden="true">💌</div>
+          <span id="letter-tap-label" class="envelope-cta">Tap to Unfold the Letter 💌</span>
+        </button>
+
+        <!-- Unfolded Lined Stationery Paper -->
+        <article id="unfolded-letter" class="stationery-paper hidden" aria-live="polite">
+          <div class="washi-tape washi-top-center washi-lavender" aria-hidden="true"></div>
+          <div class="stationery-inner">
+            <p id="letter-salutation" class="letter-salutation"></p>
+            <div id="letter-body" class="letter-body"></div>
+            <div class="letter-footer">
+              <p id="letter-signoff" class="letter-signoff"></p>
+              <p id="letter-signature" class="letter-signature"></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: PLAYFUL FINALE & REDEEMABLE TREAT COUPONS -->
+    <section id="chapter-finale" class="chapter-section reveal-on-scroll">
+      <div class="chapter-head">
+        <span id="finale-eyebrow" class="chapter-eyebrow"></span>
+      </div>
+
+      <!-- Playful Question Card -->
+      <div id="promise-card" class="scrapbook-panel promise-card">
+        <div class="washi-tape washi-top-center washi-blush" aria-hidden="true"></div>
+        <h2 id="finale-question" class="chapter-title"></h2>
+        <p id="dodge-message" class="dodge-message" aria-live="polite"></p>
+        <div id="promise-btn-stage" class="promise-btn-stage">
+          <button id="promise-yes-btn" class="primary-glow-btn" type="button"></button>
+          <button id="promise-no-btn" class="ghost-pill-btn dodge-btn" type="button"></button>
+        </div>
+      </div>
+
+      <!-- Treat Coupons Reveal -->
+      <div id="coupons-reveal" class="coupons-reveal hidden" aria-live="polite">
+        <div class="chapter-head coupons-head">
+          <h3 id="coupons-title" class="chapter-title"></h3>
+          <p id="coupons-subtitle" class="chapter-subtitle"></p>
+        </div>
+        <div id="coupons-grid" class="coupons-grid"></div>
+      </div>
+
+      <!-- Footer Signature -->
+      <footer class="keepsake-footer">
+        <p id="footer-note"></p>
+        <button id="replay-magic-btn" class="ghost-pill-btn replay-btn" type="button">
+          Replay the Magic ✨
+        </button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- POLAROID LIGHTBOX MODAL (for full-screen photo & note viewing on phone) -->
+  <div id="polaroid-modal" class="polaroid-modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-caption">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card">
+      <button id="modal-close-btn" class="modal-close-btn" type="button" aria-label="Close memory view">✕</button>
+      <div id="modal-media-wrap" class="modal-media-wrap"></div>
+      <div class="modal-text-wrap">
+        <span id="modal-date" class="modal-date"></span>
+        <h3 id="modal-caption" class="modal-caption"></h3>
+        <p id="modal-note" class="modal-note"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
