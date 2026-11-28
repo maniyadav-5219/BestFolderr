@@ -422,7 +422,7 @@
     $("entrance-btn-text").textContent = ent.buttonText || "Tap to Open ✨";
 
     $("header-date-label").textContent = cfg.birthdayDateLabel || "A Special Day ✨";
-    $("header-for-label").textContent = `Made for ${cfg.friendName || "You"}`;
+    $("header-for-label").textContent = `Made for ${cfg.friendName || "You"} • by ${cfg.senderName || "Me"}`;
 
     $("open-keepsake-btn").addEventListener("click", () => {
       AudioEngine.ensureContext();

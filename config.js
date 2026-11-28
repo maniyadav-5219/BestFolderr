@@ -8,13 +8,13 @@ window.BIRTHDAY_CONFIG = {
   // 1. Details
   friendName: "Khushi",
   friendNickname: "Mexican Hot Pot",
-  senderName: "Your Bestie",
+  senderName: "HumPum Paneer",
   birthdayDateLabel: "A Special Day ✨",
-  pageTitle: "Happy Birthday Khushi ✨ A Little Keepsake For You",
+  pageTitle: "Happy Birthday Khushi ✨ From HumPum Paneer",
 
   // 2. Entrance Cover
   entrance: {
-    badge: "A Little Something For You",
+    badge: "From HumPum Paneer • For Khushi",
     headline: "Happy Birthday, Khushi",
     subtext:
       "A soft corner filled with our favorite captured moments, little smiles, and memories.",
@@ -365,20 +365,21 @@ window.BIRTHDAY_CONFIG = {
       "Stay happy, stay healthy, and keep being you. ❤️",
     ],
     signOff: "Always in your corner,",
-    signature: "Mexican Hot Pot's Bestie ✨",
+    signature: "Your HumPum Paneer ✨",
   },
 
   // 9. Chapter 6: The Custom Vouchers
   finale: {
     eyebrow: "Chapter 06 • One Last Thing",
-    question: "Do you promise to celebrate yourself extra big today?",
-    yesButton: "Pinky Promise! ✨",
-    noButton: "Hmm, maybe later 🙈",
+    question:
+      "Kya tum meri ladki ho?\nKya tum mere saath bahut saari memories banaogi?\nKya tum overthink karna band karogi?\nKya tum apni health ka dhyan rakhogi?\nKya tum meri saari baat manogi?\n(Himmat hai toh ‘Na’ bolke dikhao 😌)",
+    yesButton: "Haan, Bilkul! Pinky Promise ✨",
+    noButton: "Naa... 🙈",
     noDodges: [
-      "Wait—try the other button! 👀",
-      "Nice try, Khushi! Today is all about you 🎀",
-      "Nope, Mexican Hot Pot has to celebrate! ✨",
-      "Okay okay, you know the answer 😄",
+      "Himmat toh dekho! Try again 👀",
+      "Arey Mexican Hot Pot, ‘Na’ wala option kaam nahi karta! 🎀",
+      "HumPum Paneer ke saamne naa? Impossible! ✨",
+      "Bas ab maan bhi jao, ‘Haan’ dabao 😄",
     ],
     couponsTitle: "Your Birthday Treat Vouchers 🎟️",
     couponsSubtitle:

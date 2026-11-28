@@ -1234,6 +1234,12 @@ body {
   text-align: center;
 }
 
+#finale-question {
+  white-space: pre-line;
+  font-size: clamp(1.32rem, 4.6vw, 1.8rem);
+  line-height: 1.5;
+}
+
 .dodge-message {
   min-height: 22px;
   margin: 6px 0 16px;
