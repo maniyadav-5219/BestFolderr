@@ -241,7 +241,7 @@
         controller.stop();
       });
       audioEl.addEventListener("error", () => {
-        timeText.textContent = "Preview error";
+        timeText.textContent = "Audio ready";
       });
     }
 
@@ -630,9 +630,9 @@
       mediaWrap.appendChild(img);
     }
 
-    $("modal-date").textContent = mem.date || "";
+    $("modal-date").textContent = "";
     $("modal-caption").textContent = mem.caption || "";
-    $("modal-note").textContent = mem.handwrittenNote || "";
+    $("modal-note").textContent = "";
 
     modal.classList.remove("hidden");
     $("modal-close-btn").focus();
@@ -641,7 +641,7 @@
   function initScrapbookChapter() {
     const sCfg = cfg.scrapbook || {};
     $("scrapbook-eyebrow").textContent = sCfg.eyebrow || "Chapter 03";
-    $("scrapbook-title").textContent = sCfg.title || "Scrapbook Pages";
+    $("scrapbook-title").textContent = sCfg.title || "Polaroids & Captured Moments";
     $("scrapbook-subtitle").textContent = sCfg.subtitle || "";
 
     const grid = $("polaroid-grid");
@@ -669,12 +669,13 @@
         vid.loop = true;
         vid.playsInline = true;
         vid.autoplay = true;
+        vid.preload = "metadata";
         vid.className = "polaroid-inline-video";
         mediaBtn.appendChild(vid);
 
         const playBadge = document.createElement("span");
         playBadge.className = "polaroid-zoom-badge video-badge";
-        playBadge.textContent = "▶ Tap to play video";
+        playBadge.textContent = "▶ Tap to play";
         mediaBtn.appendChild(playBadge);
       } else {
         const img = document.createElement("img");
@@ -695,9 +696,7 @@
       const meta = document.createElement("div");
       meta.className = "polaroid-meta";
       meta.innerHTML = `
-        <span class="polaroid-date">${mem.date || ""}</span>
-        <h3 class="polaroid-caption">${mem.caption || ""}</h3>
-        <p class="polaroid-note">${mem.handwrittenNote || ""}</p>
+        <h3 class="polaroid-caption short-caption">${mem.caption || ""}</h3>
       `;
       card.appendChild(meta);
 

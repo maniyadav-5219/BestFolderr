@@ -1,188 +1,342 @@
 /**
  * ✨ BIRTHDAY KEEPSAKE CONFIGURATION ✨
  * ---------------------------------------------------------
- * Edit this file to personalize the texts, wishes, and names!
- * All your 7 photos, 2 mini-videos, and audio recording have
- * been hooked up below.
+ * Clean, aesthetic, soft scrapbook configuration.
+ * Short 2-3 word captions per memory.
  */
 
 window.BIRTHDAY_CONFIG = {
-  // 1. Who is this for & who made it?
-  friendName: "[HER NAME]", // 👈 REPLACE WITH HER REAL NAME (e.g. "Ananya", "Sara", "Riya")
-  friendNickname: "[HER NICKNAME]", // 👈 OPTIONAL: cute nickname (e.g. "Sunshine", "Drama Queen")
-  senderName: "[YOUR NAME]", // 👈 REPLACE WITH YOUR NAME / NICKNAME
+  // 1. Details
+  friendName: "Birthday Girl",
+  friendNickname: "Sunshine",
+  senderName: "Your Bestie",
   birthdayDateLabel: "A Special Day ✨",
   pageTitle: "Happy Birthday ✨ A Little Keepsake For You",
 
-  // 2. Entrance Cover (the sealed keepsake screen)
+  // 2. Entrance Cover
   entrance: {
     badge: "A Little Something For You",
     headline: "Happy Birthday",
     subtext:
-      "A tiny corner of the internet filled with our captured moments, soft memories, and little notes—crafted just for you.",
+      "A soft corner filled with our favorite captured moments, little smiles, and memories.",
     buttonText: "Tap to Open Your Keepsake ✨",
   },
 
-  // 3. Optional Background Music (or built-in soft music-box chimes)
+  // 3. Background Music
   backgroundMusic: {
-    src: "", // leave empty to use built-in sweet music-box chimes
+    src: "",
     title: "Dreamy Birthday Chimes",
   },
 
-  // 4. Chapter 1: Interactive Birthday Cake
+  // 4. Chapter 1: Cake
   cake: {
     eyebrow: "Chapter 01 • Make a Wish",
     title: "Close your eyes & blow out the candles",
     instruction: "Tap each candle (or use the blow button) to make your birthday wish!",
     blowButtonText: "Blow Out Candles ✨",
     candleCount: 5,
-    wishRevealedTitle: "May every single wish find its way to you ✨",
+    wishRevealedTitle: "May every wish come true ✨",
     wishRevealedText:
-      "Here’s to another year of spontaneous plans, laughing until our stomachs hurt, and you shining as effortlessly bright as you always do.",
+      "Here's to endless laughter, beautiful days, and all the happiness you deserve.",
   },
 
-  // 5. Chapter 2: Pop the Dream Bubbles (Interactive Compliments & Inside Jokes)
+  // 5. Chapter 2: Dream Bubbles
   bubbles: {
     eyebrow: "Chapter 02 • Pop For Little Notes",
     title: "Tap the floating bubbles",
-    subtitle: "Each one holds a tiny reminder of why having you in my life is so special.",
+    subtitle: "Tiny reminders of why having you in my life is so special.",
     items: [
       {
         label: "Your Smile",
         emoji: "🌸",
-        note: "Your smile has this effortless warmth that can instantly reset even the most hectic day.",
+        note: "Your smile has this effortless warmth that brightens any day.",
       },
       {
         label: "100% Real",
         emoji: "✨",
-        note: "Thank you for always listening without judgment and being someone I can always be myself around.",
+        note: "Thank you for always being someone I can completely be myself around.",
       },
       {
         label: "Our Chaos",
         emoji: "🫧",
-        note: "Nobody else turns random everyday moments and conversations into pure comedy quite like you.",
+        note: "Nobody turns simple moments into pure fun quite like you.",
       },
       {
         label: "Your Heart",
         emoji: "🦋",
-        note: "The genuine kindness and care you show to people around you is truly rare and special.",
+        note: "The genuine kindness you show everyone is truly rare.",
       },
       {
         label: "Main Character",
         emoji: "🌙",
-        note: "Reminder: You deserve all the peace, soft moments, and exciting adventures this year.",
+        note: "You deserve all the peace, joy, and wonderful adventures this year.",
       },
       {
         label: "Always Grateful",
         emoji: "🎀",
-        note: "Even during busy schedules, knowing you're in my corner means the world to me.",
+        note: "Knowing you're in my corner means the world to me.",
       },
     ],
   },
 
-  // 6. Chapter 3: Polaroid Memory Scrapbook (Photos + Mini-Videos + Captions)
-  // 📸 We hooked up your 7 Photos + 2 Live Videos here!
+  // 6. Chapter 3: Scrapbook (All 15 Photos & 16 Videos with short 2-3 word captions)
   scrapbook: {
     eyebrow: "Chapter 03 • Scrapbook Pages",
     title: "Polaroids & Captured Moments",
-    subtitle:
-      "Tap any photo or video card to open it full-screen and relive the moment ✨",
+    subtitle: "Tap any Polaroid or video reel to view it ✨",
     memories: [
+      // 1
       {
         type: "photo",
         src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM.jpeg",
-        date: "Special Memory",
-        caption: "Golden hour and your brightest smile",
-        handwrittenNote:
-          "Looking at this always reminds me of how lighthearted and easy everything feels when we hang out.",
+        caption: "Golden hour smile",
         tapeColor: "blush",
-        tilt: "-2.5deg",
+        tilt: "-2deg",
       },
+      // 2
       {
         type: "video",
         src: "assets/photos/WhatsApp Video 2026-11-28 at 10.46.31 PM.mp4",
-        date: "Live Moment 🎥",
-        caption: "A captured memory in motion",
-        handwrittenNote:
-          "Photos are sweet, but having this little video memory makes it feel like it was just yesterday.",
+        caption: "Live candid moment",
         tapeColor: "gold",
         tilt: "2deg",
       },
+      // 3
       {
         type: "photo",
         src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (1).jpeg",
-        date: "Favorite Vibe",
-        caption: "One of those moments that became an instant favorite",
-        handwrittenNote:
-          "Proof that the simplest days end up being the ones we remember and smile about the most.",
-        tapeColor: "lavender",
-        tilt: "-1.8deg",
-      },
-      {
-        type: "video",
-        src: "assets/photos/WhatsApp Video 2026-11-28 at 10.46.31 PM (1).mp4",
-        date: "Memory Reel 🎬",
-        caption: "Another little video snapshot",
-        handwrittenNote:
-          "Because the best moments are the candid ones you never planned to record in the first place.",
-        tapeColor: "mint",
-        tilt: "2.2deg",
-      },
-      {
-        type: "photo",
-        src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (2).jpeg",
-        date: "Good Times",
-        caption: "Just pure good energy right here",
-        handwrittenNote:
-          "No matter what's going on, talking with you always brings a sense of calm and a lot of laughter.",
-        tapeColor: "blush",
-        tilt: "-2deg",
-      },
-      {
-        type: "photo",
-        src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (3).jpeg",
-        date: "Unfiltered Us",
-        caption: "A comfort memory",
-        handwrittenNote:
-          "It's rare to find someone who matches your frequency so naturally. Very grateful for this bond.",
-        tapeColor: "gold",
-        tilt: "1.5deg",
-      },
-      {
-        type: "photo",
-        src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (4).jpeg",
-        date: "Memories",
-        caption: "Cherished chapters of us",
-        handwrittenNote:
-          "Time flies by, but moments like these are permanently etched in my favorite memories.",
+        caption: "Pure good vibes",
         tapeColor: "lavender",
         tilt: "-1.5deg",
       },
+      // 4
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 10.46.31 PM (1).mp4",
+        caption: "Memory in motion",
+        tapeColor: "mint",
+        tilt: "1.8deg",
+      },
+      // 5
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (2).jpeg",
+        caption: "Aesthetic as always",
+        tapeColor: "blush",
+        tilt: "-2deg",
+      },
+      // 6
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.56 PM.mp4",
+        caption: "Our fun chaos",
+        tapeColor: "gold",
+        tilt: "2.2deg",
+      },
+      // 7
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (3).jpeg",
+        caption: "Comfort memories forever",
+        tapeColor: "lavender",
+        tilt: "-1.8deg",
+      },
+      // 8
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.56 PM (1).mp4",
+        caption: "Little stolen moments",
+        tapeColor: "mint",
+        tilt: "1.5deg",
+      },
+      // 9
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (4).jpeg",
+        caption: "Unfiltered genuine laughs",
+        tapeColor: "blush",
+        tilt: "-2.2deg",
+      },
+      // 10
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.56 PM (2).mp4",
+        caption: "Laughing out loud",
+        tapeColor: "gold",
+        tilt: "2deg",
+      },
+      // 11
       {
         type: "photo",
         src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (5).jpeg",
-        date: "Timeless",
-        caption: "The effortless aesthetic",
-        handwrittenNote:
-          "You bringing all your elegance and charm into the frame, as always!",
-        tapeColor: "mint",
-        tilt: "2deg",
+        caption: "Effortlessly timeless vibe",
+        tapeColor: "lavender",
+        tilt: "-1.5deg",
       },
+      // 12
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.56 PM (3).mp4",
+        caption: "Caught on camera",
+        tapeColor: "mint",
+        tilt: "1.8deg",
+      },
+      // 13
       {
         type: "photo",
         src: "assets/photos/WhatsApp Image 2026-11-28 at 10.46.31 PM (6).jpeg",
-        date: "To Many More",
-        caption: "Cheers to all the memories ahead",
-        handwrittenNote:
-          "Can't wait to add so many more Polaroids and adventures to our collection this year.",
+        caption: "To many more",
         tapeColor: "blush",
         tilt: "-2deg",
+      },
+      // 14
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.57 PM.mp4",
+        caption: "Adventures with you",
+        tapeColor: "gold",
+        tilt: "2.5deg",
+      },
+      // 15
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.54 PM.jpeg",
+        caption: "Sunshine and smiles",
+        tapeColor: "lavender",
+        tilt: "-1.6deg",
+      },
+      // 16
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.57 PM (1).mp4",
+        caption: "Just bestie things",
+        tapeColor: "mint",
+        tilt: "2deg",
+      },
+      // 17
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.54 PM (1).jpeg",
+        caption: "Brightest mood booster",
+        tapeColor: "blush",
+        tilt: "-2deg",
+      },
+      // 18
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.57 PM (2).mp4",
+        caption: "Replaying this memory",
+        tapeColor: "gold",
+        tilt: "1.8deg",
+      },
+      // 19
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.56 PM.jpeg",
+        caption: "Prettiest warm memory",
+        tapeColor: "lavender",
+        tilt: "-1.5deg",
+      },
+      // 20
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.57 PM (3).mp4",
+        caption: "Spontaneous fun vibes",
+        tapeColor: "mint",
+        tilt: "2deg",
+      },
+      // 21
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.56 PM (1).jpeg",
+        caption: "Cherished little moments",
+        tapeColor: "blush",
+        tilt: "-2.2deg",
+      },
+      // 22
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.57 PM (4).mp4",
+        caption: "Never getting old",
+        tapeColor: "gold",
+        tilt: "1.7deg",
+      },
+      // 23
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.56 PM (2).jpeg",
+        caption: "Favorite frame forever",
+        tapeColor: "lavender",
+        tilt: "-1.8deg",
+      },
+      // 24
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.59 PM.mp4",
+        caption: "One more story",
+        tapeColor: "mint",
+        tilt: "2deg",
+      },
+      // 25
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.56 PM (3).jpeg",
+        caption: "Always matching energy",
+        tapeColor: "blush",
+        tilt: "-2deg",
+      },
+      // 26
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.59 PM (1).mp4",
+        caption: "Living the moment",
+        tapeColor: "gold",
+        tilt: "1.8deg",
+      },
+      // 27
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.56 PM (4).jpeg",
+        caption: "Gentle happy day",
+        tapeColor: "lavender",
+        tilt: "-1.6deg",
+      },
+      // 28
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.59 PM (2).mp4",
+        caption: "Candid video diary",
+        tapeColor: "mint",
+        tilt: "2.2deg",
+      },
+      // 29
+      {
+        type: "photo",
+        src: "assets/photos/WhatsApp Image 2026-11-28 at 11.32.56 PM (5).jpeg",
+        caption: "Sweetest smile captured",
+        tapeColor: "blush",
+        tilt: "-2deg",
+      },
+      // 30
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.59 PM (3).mp4",
+        caption: "Unfiltered happy vibes",
+        tapeColor: "gold",
+        tilt: "1.8deg",
+      },
+      // 31
+      {
+        type: "video",
+        src: "assets/photos/WhatsApp Video 2026-11-28 at 11.32.59 PM (4).mp4",
+        caption: "Forever favorite memory",
+        tapeColor: "mint",
+        tilt: "-1.5deg",
       },
     ],
   },
 
-  // 7. Chapter 4: Voice Note Jukebox
-  // 🎙️ We connected your WhatsApp Audio recording right here!
+  // 7. Chapter 4: Voice Note
   voiceNotes: {
     eyebrow: "Chapter 04 • Voice Note For You",
     title: "A Little Recording For Your Day",
@@ -199,12 +353,12 @@ window.BIRTHDAY_CONFIG = {
     ],
   },
 
-  // 8. Chapter 5: Handwritten Keepsake Letter
+  // 8. Chapter 5: Letter
   letter: {
     eyebrow: "Chapter 05 • From Me To You",
     title: "A Little Note On Paper",
     tapToOpenLabel: "Tap to Unfold the Letter 💌",
-    salutation: "Dear [HER NAME],", // 👈 REPLACE WITH HER NAME OR NICKNAME
+    salutation: "Dear Birthday Girl,",
     paragraphs: [
       "Happy, happy birthday! I wanted to put together something you could keep, revisit, and smile at whenever you feel like—something a little more thoughtful than a standard text message.",
       "Having a friend like you is truly one of the warmest blessings. You have this effortless way of making the people around you feel comfortable, cheered for, and genuinely appreciated.",
@@ -213,10 +367,10 @@ window.BIRTHDAY_CONFIG = {
       "No matter where life takes us or how busy things get, you will always have an unshakeable friend and cheerleader in me. Have the happiest birthday today!",
     ],
     signOff: "With warmest wishes & gratitude,",
-    signature: "[YOUR NAME] ✨", // 👈 REPLACE WITH YOUR NAME
+    signature: "Your Bestie ✨",
   },
 
-  // 9. Chapter 6: Playful Finale & Redeemable Treat Coupons
+  // 9. Chapter 6: The Custom Vouchers
   finale: {
     eyebrow: "Chapter 06 • One Last Thing",
     question: "Do you promise to celebrate yourself extra big today?",
@@ -233,22 +387,22 @@ window.BIRTHDAY_CONFIG = {
       "Tap any voucher to claim & stamp it—valid anytime, no expiry date!",
     coupons: [
       {
-        id: "coffee-treat",
-        title: "Coffee & Dessert Date",
-        detail: "Your favorite beverage + any dessert you pick, completely on me.",
-        tag: "Anytime • On Me",
+        id: "gandhinagar-treat",
+        title: "Humpum Paneer & Mexican Hotpot",
+        detail: "Unlimited Humpum Paneer and Mexican Hotpot dates in Gandhinagar.",
+        tag: "Gandhinagar • Unlimited",
       },
       {
-        id: "movie-hangout",
-        title: "Your Choice Hangout",
-        detail: "Long drive, favorite food spot, or movie watch—100% your call.",
-        tag: "Your Pick",
+        id: "ahmedabad-treat",
+        title: "Gotila & TRP Dates",
+        detail: "Unlimited Gotila and TRP dates in Ahmedabad.",
+        tag: "Ahmedabad • Unlimited",
       },
       {
-        id: "pep-talk",
-        title: "Emergency Hype & Rant Pass",
-        detail: "Redeem whenever you need instant moral support, a cheer-up, or a vent session.",
-        tag: "Unlimited Uses",
+        id: "unlimited-trips",
+        title: "Memories on Unlimited Trips",
+        detail: "Endless new road trips, journeys, and creating unforgettable memories.",
+        tag: "Anywhere • No Expiry",
       },
     ],
   },

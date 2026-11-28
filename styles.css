@@ -948,11 +948,17 @@ body {
 }
 
 .polaroid-caption {
-  margin: 4px 0 6px;
+  margin: 6px 0 2px;
   font-family: var(--font-hand);
   font-size: 1.48rem;
   line-height: 1.18;
   color: var(--ink-primary);
+  text-align: center;
+}
+
+.polaroid-caption.short-caption {
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
 }
 
 .polaroid-note {
