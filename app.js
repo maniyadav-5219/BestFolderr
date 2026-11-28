@@ -226,7 +226,7 @@
     let isPlaying = false;
 
     if (src) {
-      audioEl = new Audio(src);
+      audioEl = new Audio(encodeURI(src));
       audioEl.preload = "metadata";
       audioEl.addEventListener("loadedmetadata", () => {
         timeText.textContent = `0:00 / ${formatTime(audioEl.duration)}`;
@@ -617,7 +617,7 @@
 
     if (mem.type === "video") {
       const vid = document.createElement("video");
-      vid.src = mem.src;
+      vid.src = encodeURI(mem.src);
       vid.controls = true;
       vid.autoplay = true;
       vid.playsInline = true;
@@ -625,7 +625,7 @@
       mediaWrap.appendChild(vid);
     } else {
       const img = document.createElement("img");
-      img.src = mem.src;
+      img.src = encodeURI(mem.src);
       img.alt = mem.caption || "Birthday memory photo";
       mediaWrap.appendChild(img);
     }
@@ -664,11 +664,9 @@
 
       if (mem.type === "video") {
         const vid = document.createElement("video");
-        vid.src = mem.src;
+        vid.src = `${encodeURI(mem.src)}#t=0.1`;
         vid.muted = true;
-        vid.loop = true;
         vid.playsInline = true;
-        vid.autoplay = true;
         vid.preload = "metadata";
         vid.className = "polaroid-inline-video";
         mediaBtn.appendChild(vid);
@@ -679,9 +677,9 @@
         mediaBtn.appendChild(playBadge);
       } else {
         const img = document.createElement("img");
-        img.src = mem.src;
+        img.src = encodeURI(mem.src);
         img.alt = mem.caption || "Memory photo";
-        img.loading = "lazy";
+        img.decoding = "async";
         mediaBtn.appendChild(img);
 
         const zoomBadge = document.createElement("span");
