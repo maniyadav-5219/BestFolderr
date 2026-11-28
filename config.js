@@ -1,22 +1,21 @@
 /**
  * ✨ BIRTHDAY KEEPSAKE CONFIGURATION ✨
  * ---------------------------------------------------------
- * Clean, aesthetic, soft scrapbook configuration.
- * Short 2-3 word captions per memory.
+ * Personal details for Khushi (Mexican Hot Pot)
  */
 
 window.BIRTHDAY_CONFIG = {
   // 1. Details
-  friendName: "Birthday Girl",
-  friendNickname: "Sunshine",
+  friendName: "Khushi",
+  friendNickname: "Mexican Hot Pot",
   senderName: "Your Bestie",
   birthdayDateLabel: "A Special Day ✨",
-  pageTitle: "Happy Birthday ✨ A Little Keepsake For You",
+  pageTitle: "Happy Birthday Khushi ✨ A Little Keepsake For You",
 
   // 2. Entrance Cover
   entrance: {
     badge: "A Little Something For You",
-    headline: "Happy Birthday",
+    headline: "Happy Birthday, Khushi",
     subtext:
       "A soft corner filled with our favorite captured moments, little smiles, and memories.",
     buttonText: "Tap to Open Your Keepsake ✨",
@@ -35,7 +34,7 @@ window.BIRTHDAY_CONFIG = {
     instruction: "Tap each candle (or use the blow button) to make your birthday wish!",
     blowButtonText: "Blow Out Candles ✨",
     candleCount: 5,
-    wishRevealedTitle: "May every wish come true ✨",
+    wishRevealedTitle: "May every wish come true, Khushi ✨",
     wishRevealedText:
       "Here's to endless laughter, beautiful days, and all the happiness you deserve.",
   },
@@ -353,21 +352,20 @@ window.BIRTHDAY_CONFIG = {
     ],
   },
 
-  // 8. Chapter 5: Letter
+  // 8. Chapter 5: Khushi's Note
   letter: {
     eyebrow: "Chapter 05 • From Me To You",
     title: "A Little Note On Paper",
     tapToOpenLabel: "Tap to Unfold the Letter 💌",
-    salutation: "Dear Birthday Girl,",
+    salutation: "Happy birthday to my ladki! ❤️",
     paragraphs: [
-      "Happy, happy birthday! I wanted to put together something you could keep, revisit, and smile at whenever you feel like—something a little more thoughtful than a standard text message.",
-      "Having a friend like you is truly one of the warmest blessings. You have this effortless way of making the people around you feel comfortable, cheered for, and genuinely appreciated.",
-      "Thank you for every deep conversation, every random burst of laughter, and every quiet moment where just having you around made the day better.",
-      "As you step into another beautiful year, I hope life treats you with gentleness, brings you closer to everything you've been working toward, and surrounds you with genuine happiness.",
-      "No matter where life takes us or how busy things get, you will always have an unshakeable friend and cheerleader in me. Have the happiest birthday today!",
+      "Wishing you bahut saara success, good health, prosperity, and dher saari khushiyaan. ✨ You are genuinely very close to me, and having you in my life has been nothing short of a blessing. I wish nothing but the absolute best for you. 🌸",
+      "Bas, zyada socha mat karo, overthink karna thoda kam karo, apni health ka dhyan rakha karo, and mere saath aise hi bahut saari memories banate rehna. 🫂",
+      "Words will never be enough to express how much you mean to me, but I hope you always know how special you are. I hope this coming year brings you everything good that you deserve and so much more. 🌟",
+      "Stay happy, stay healthy, and keep being you. ❤️",
     ],
-    signOff: "With warmest wishes & gratitude,",
-    signature: "Your Bestie ✨",
+    signOff: "Always in your corner,",
+    signature: "Mexican Hot Pot's Bestie ✨",
   },
 
   // 9. Chapter 6: The Custom Vouchers
@@ -378,8 +376,8 @@ window.BIRTHDAY_CONFIG = {
     noButton: "Hmm, maybe later 🙈",
     noDodges: [
       "Wait—try the other button! 👀",
-      "Nice try! Today is all about you 🎀",
-      "Nope, dodging is not permitted! ✨",
+      "Nice try, Khushi! Today is all about you 🎀",
+      "Nope, Mexican Hot Pot has to celebrate! ✨",
       "Okay okay, you know the answer 😄",
     ],
     couponsTitle: "Your Birthday Treat Vouchers 🎟️",
